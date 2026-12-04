@@ -336,7 +336,7 @@ fi
 #######################################
 
  # renovate: datasource=github-releases depName=terraform-docs/terraform-docs
-TERRAFORM_DOCS_VERSION=v0.24.0
+TERRAFORM_DOCS_VERSION=v0.25.1
 BINARY=terraform-docs
 set +e
 INSTALLED_TERRADOCS_VERSION="$(terraform-docs --version | head -1 | cut -d' ' -f3)"
@@ -400,7 +400,7 @@ if [[ $OSTYPE == 'darwin'* ]]; then
 fi
 
 # renovate: datasource=github-releases depName=aquasecurity/trivy
-TRIVY_VERSION=v0.76.2
+TRIVY_VERSION=v0.77.0
 BINARY=trivy
 set +e
 INSTALLED_TRIVY_VERSION="$(trivy version | grep "Version:" | cut -d' ' -f2)"
@@ -485,7 +485,7 @@ fi
 #######################################
 
 # renovate: datasource=github-releases depName=rust-lang/rust
-RUST_VERSION=1.99.1
+RUST_VERSION=1.100.1
 BINARY=rustc
 set +e
 INSTALLED_RUST_VERSION="$(rustc --version 2>/dev/null | cut -d' ' -f2)"
@@ -555,7 +555,7 @@ fi
 #######################################
 
  # renovate: datasource=github-releases depName=koalaman/shellcheck
-SHELLCHECK_VERSION=v0.11.0
+SHELLCHECK_VERSION=v0.12.0
 BINARY=shellcheck
 set +e
 INSTALLED_SHELLCHECK_VERSION="$(shellcheck --version | grep "version:" | cut -d' ' -f2)"
@@ -647,7 +647,7 @@ fi
 #######################################
 
  # renovate: datasource=github-releases depName=helm/helm
-HELM_VERSION=v4.3.1
+HELM_VERSION=v4.3.2
 BINARY=helm
 set +e
 INSTALLED_HELM_VERSION="$(helm version | cut -d':' -f2 | cut -d'"' -f2)"
@@ -674,7 +674,7 @@ fi
 #######################################
 
  # renovate: datasource=github-releases depName=kubernetes/kubernetes
-KUBECTL_VERSION=v1.37.2
+KUBECTL_VERSION=v1.37.3
 BINARY=kubectl
 set +e
 INSTALLED_KUBECTL_VERSION="$(kubectl version --output yaml --client | grep "gitVersion" | cut -d' ' -f4)"
@@ -767,7 +767,7 @@ fi
 #######################################
 
 # renovate: datasource=github-releases depName=astral-sh/uv
-UV_VERSION=0.13.7
+UV_VERSION=0.13.13
 BINARY=uv
 set +e
 INSTALLED_UV_VERSION="$(uv --version 2>/dev/null | cut -d' ' -f2)"
